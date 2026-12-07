@@ -192,15 +192,15 @@ repository-level license checksum.
 - `crypto-common 0.1.7` — `MIT OR Apache-2.0` — https://github.com/RustCrypto/traits
 - `crypto-common 0.2.2` — `MIT OR Apache-2.0` — https://github.com/RustCrypto/traits
 - `ctutils 0.4.8` — `Apache-2.0 OR MIT` — https://github.com/RustCrypto/utils
-- `curve25519-dalek 4.1.3` — `BSD-3-Clause` — https://github.com/dalek-cryptography/curve25519-dalek/tree/main/curve25519-dalek
+- `curve25519-dalek 5.1.0` — `BSD-3-Clause` — https://github.com/dalek-cryptography/curve25519-dalek/tree/main/curve25519-dalek
 - `dashmap 6.2.1` — `MIT` — https://github.com/xacrimon/dashmap
 - `digest 0.10.7` — `MIT OR Apache-2.0` — https://github.com/RustCrypto/traits
 - `digest 0.11.3` — `MIT OR Apache-2.0` — https://github.com/RustCrypto/traits
 - `dirs 6.0.0` — `MIT OR Apache-2.0` — https://github.com/soc/dirs-rs
 - `dirs-sys 0.5.0` — `MIT OR Apache-2.0` — https://github.com/dirs-dev/dirs-sys-rs
 - `ecb 0.1.2` — `MIT` — https://github.com/magic-akari/ecb
-- `ed25519 2.2.3` — `Apache-2.0 OR MIT` — https://github.com/RustCrypto/signatures/tree/master/ed25519
-- `ed25519-dalek 2.2.0` — `BSD-3-Clause` — https://github.com/dalek-cryptography/curve25519-dalek/tree/main/ed25519-dalek
+- `ed25519 3.0.0` — `Apache-2.0 OR MIT` — https://github.com/RustCrypto/signatures
+- `ed25519-dalek 3.0.0` — `BSD-3-Clause` — https://github.com/dalek-cryptography/curve25519-dalek/tree/main/ed25519-dalek
 - `either 1.18.0` — `MIT OR Apache-2.0` — https://github.com/rayon-rs/either
 - `errno 0.3.14` — `MIT OR Apache-2.0` — https://github.com/lambda-fairy/rust-errno
 - `fallible-iterator 0.3.0` — `MIT OR Apache-2.0` — https://github.com/sfackler/rust-fallible-iterator
@@ -251,9 +251,9 @@ repository-level license checksum.
 - `poly1305 0.9.1` — `Apache-2.0 OR MIT` — https://github.com/RustCrypto/universal-hashes
 - `proc-macro2 1.0.107` — `MIT OR Apache-2.0` — https://github.com/dtolnay/proc-macro2
 - `prost 0.13.5` — `Apache-2.0` — https://github.com/tokio-rs/prost
-- `prost 0.14.4` — `Apache-2.0` — https://github.com/tokio-rs/prost
+- `prost 0.14.6` — `Apache-2.0` — https://github.com/tokio-rs/prost
 - `prost-derive 0.13.5` — `Apache-2.0` — https://github.com/tokio-rs/prost
-- `prost-derive 0.14.4` — `Apache-2.0` — https://github.com/tokio-rs/prost
+- `prost-derive 0.14.6` — `Apache-2.0` — https://github.com/tokio-rs/prost
 - `quote 1.0.47` — `MIT OR Apache-2.0` — https://github.com/dtolnay/quote
 - `rand_core 0.10.1` — `MIT OR Apache-2.0` — https://github.com/rust-random/rand_core
 - `rayon 1.12.0` — `MIT OR Apache-2.0` — https://github.com/rayon-rs/rayon
@@ -274,12 +274,12 @@ repository-level license checksum.
 - `serde 1.0.229` — `MIT OR Apache-2.0` — https://github.com/serde-rs/serde
 - `serde_core 1.0.229` — `MIT OR Apache-2.0` — https://github.com/serde-rs/serde
 - `serde_derive 1.0.229` — `MIT OR Apache-2.0` — https://github.com/serde-rs/serde
-- `serde_json 1.0.154` — `MIT OR Apache-2.0` — https://github.com/serde-rs/json
-- `serde_spanned 1.1.1` — `MIT OR Apache-2.0` — https://github.com/toml-rs/toml
+- `serde_json 1.0.157` — `MIT OR Apache-2.0` — https://github.com/serde-rs/json
+- `serde_spanned 1.1.3` — `MIT OR Apache-2.0` — https://github.com/toml-rs/toml
 - `sha2 0.10.9` — `MIT OR Apache-2.0` — https://github.com/RustCrypto/hashes
 - `sha2 0.11.1` — `MIT OR Apache-2.0` — https://github.com/RustCrypto/hashes
 - `signal-hook-registry 1.4.8` — `MIT OR Apache-2.0` — https://github.com/vorner/signal-hook
-- `signature 2.2.0` — `Apache-2.0 OR MIT` — https://github.com/RustCrypto/traits/tree/master/signature
+- `signature 3.0.0` — `Apache-2.0 OR MIT` — https://github.com/RustCrypto/traits
 - `silk-rs 0.2.0` — `MIT` — https://github.com/lz1998/silk-rs
 - `simd-adler32 0.3.10` — `MIT` — https://github.com/mcountryman/simd-adler32
 - `siphasher 1.0.3` — `MIT OR Apache-2.0` — https://github.com/jedisct1/rust-siphash
@@ -296,10 +296,10 @@ repository-level license checksum.
 - `tinyvec_macros 0.1.1` — `MIT OR Apache-2.0 OR Zlib` — https://github.com/Soveu/tinyvec_macros
 - `tokio 1.53.1` — `MIT` — https://github.com/tokio-rs/tokio
 - `tokio-macros 2.7.2` — `MIT` — https://github.com/tokio-rs/tokio
-- `toml 1.1.4+spec-1.1.0` — `MIT OR Apache-2.0` — https://github.com/toml-rs/toml
-- `toml_datetime 1.1.1+spec-1.1.0` — `MIT OR Apache-2.0` — https://github.com/toml-rs/toml
-- `toml_parser 1.1.3+spec-1.1.0` — `MIT OR Apache-2.0` — https://github.com/toml-rs/toml
-- `toml_writer 1.1.2+spec-1.1.0` — `MIT OR Apache-2.0` — https://github.com/toml-rs/toml
+- `toml 1.2.3+spec-1.1.0` — `MIT OR Apache-2.0` — https://github.com/toml-rs/toml
+- `toml_datetime 1.1.3+spec-1.1.0` — `MIT OR Apache-2.0` — https://github.com/toml-rs/toml
+- `toml_parser 1.1.7+spec-1.1.0` — `MIT OR Apache-2.0` — https://github.com/toml-rs/toml
+- `toml_writer 1.2.0+spec-1.1.0` — `MIT OR Apache-2.0` — https://github.com/toml-rs/toml
 - `typenum 1.20.1` — `MIT OR Apache-2.0` — https://github.com/paholg/typenum
 - `unicode-ident 1.0.24` — `(MIT OR Apache-2.0) AND Unicode-3.0` — https://github.com/dtolnay/unicode-ident
 - `unicode-normalization 0.1.25` — `MIT OR Apache-2.0` — https://github.com/unicode-rs/unicode-normalization
@@ -308,7 +308,7 @@ repository-level license checksum.
 - `ureq 3.5.2` — `MIT OR Apache-2.0` — https://github.com/algesten/ureq
 - `ureq-proto 0.7.1` — `MIT OR Apache-2.0` — https://github.com/algesten/ureq-proto
 - `utf8-zero 0.8.1` — `MIT OR Apache-2.0` — https://github.com/algesten/utf8-zero
-- `walkdir 2.5.0` — `Unlicense OR MIT` — https://github.com/BurntSushi/walkdir
+- `walkdir 2.5.1` — `Unlicense OR MIT` — https://github.com/BurntSushi/walkdir
 - `webpki-roots 1.0.12` — `CDLA-Permissive-2.0` — https://github.com/rustls/webpki-roots
 - `winnow 1.0.4` — `MIT` — https://github.com/winnow-rs/winnow
 - `wx-context 0.7.4` — `MIT`
@@ -321,10 +321,10 @@ repository-level license checksum.
 - `zeroize_derive 1.5.0` — `Apache-2.0 OR MIT` — https://github.com/RustCrypto/utils
 - `zmij 1.0.23` — `MIT` — https://github.com/dtolnay/zmij
 - `zstd 0.13.5` — `BSD-3-Clause` — https://github.com/gyscos/zstd-rs
-- `zstd 0.14.4` — `BSD-3-Clause` — https://github.com/gyscos/zstd-rs
+- `zstd 0.14.5` — `BSD-3-Clause` — https://github.com/gyscos/zstd-rs
 - `zstd-safe 7.4.1` — `BSD-3-Clause` — https://github.com/gyscos/zstd-rs
-- `zstd-safe 8.3.0` — `BSD-3-Clause` — https://github.com/gyscos/zstd-rs
-- `zstd-sys 2.1.3+zstd.1.5.7` — `BSD-3-Clause AND BSD-2-Clause` — https://github.com/gyscos/zstd-rs
+- `zstd-safe 8.4.0` — `BSD-3-Clause` — https://github.com/gyscos/zstd-rs
+- `zstd-sys 2.2.0+zstd.1.6.0` — `BSD-3-Clause AND BSD-2-Clause` — https://github.com/gyscos/zstd-rs
 
 ## Rust license texts
 
@@ -618,9 +618,9 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 Used by:
 
 - `prost-derive 0.13.5`
-- `prost-derive 0.14.4`
+- `prost-derive 0.14.6`
 - `prost 0.13.5`
-- `prost 0.14.4`
+- `prost 0.14.6`
 - `ring 0.17.14`
 
 ```text
@@ -832,7 +832,7 @@ limitations under the License.
 
 Used by:
 
-- `zstd-sys 2.1.3+zstd.1.5.7`
+- `zstd-sys 2.2.0+zstd.1.6.0`
 
 ```text
 The decoders for legacy formats, in zstd/lib/legacy/, include code under the
@@ -872,10 +872,10 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 Used by:
 
 - `zstd-safe 7.4.1`
-- `zstd-safe 8.3.0`
-- `zstd-sys 2.1.3+zstd.1.5.7`
+- `zstd-safe 8.4.0`
+- `zstd-sys 2.2.0+zstd.1.6.0`
 - `zstd 0.13.5`
-- `zstd 0.14.4`
+- `zstd 0.14.5`
 
 ```text
 BSD 3-Clause License
@@ -913,7 +913,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 Used by:
 
-- `zstd-sys 2.1.3+zstd.1.5.7`
+- `zstd-sys 2.2.0+zstd.1.6.0`
 
 ```text
 BSD License
@@ -992,7 +992,47 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 Used by:
 
-- `ed25519-dalek 2.2.0`
+- `curve25519-dalek 5.1.0`
+
+```text
+Copyright (c) 2016-2021 isis agora lovecruft. All rights reserved.
+Copyright (c) 2016-2021 Henry de Valence. All rights reserved.
+Copyright (c) 2025-2026 The Beneficial AI Foundation. All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are
+met:
+
+1. Redistributions of source code must retain the above copyright
+notice, this list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright
+notice, this list of conditions and the following disclaimer in the
+documentation and/or other materials provided with the distribution.
+
+3. Neither the name of the copyright holder nor the names of its
+contributors may be used to endorse or promote products derived from
+this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS
+IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED
+TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A
+PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED
+TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR
+PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
+LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+```
+
+### BSD 3-Clause &quot;New&quot; or &quot;Revised&quot; License
+
+Used by:
+
+- `ed25519-dalek 3.0.0`
 
 ```text
 Copyright (c) 2017-2019 isis agora lovecruft. All rights reserved.
@@ -1030,28 +1070,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 Used by:
 
-- `curve25519-dalek 4.1.3`
-
-```text
-Copyright (c) <year> <owner>. 
-
-Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:
-
-1. Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer.
-
-2. Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution.
-
-3. Neither the name of the copyright holder nor the names of its contributors may be used to endorse or promote products derived from this software without specific prior written permission.
-
-THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
-
-```
-
-### BSD 3-Clause &quot;New&quot; or &quot;Revised&quot; License
-
-Used by:
-
-- `zstd-sys 2.1.3+zstd.1.5.7`
+- `zstd-sys 2.2.0+zstd.1.6.0`
 
 ```text
 The auto-generated bindings are under the 3-clause BSD license:
@@ -3348,42 +3367,6 @@ DEALINGS IN THE SOFTWARE.
 
 Used by:
 
-- `ed25519 2.2.3`
-- `signature 2.2.0`
-
-```text
-Copyright (c) 2018-2023 RustCrypto Developers
-
-Permission is hereby granted, free of charge, to any
-person obtaining a copy of this software and associated
-documentation files (the "Software"), to deal in the
-Software without restriction, including without
-limitation the rights to use, copy, modify, merge,
-publish, distribute, sublicense, and/or sell copies of
-the Software, and to permit persons to whom the Software
-is furnished to do so, subject to the following
-conditions:
-
-The above copyright notice and this permission notice
-shall be included in all copies or substantial portions
-of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
-ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
-TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
-PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
-SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
-CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
-OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
-IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
-DEALINGS IN THE SOFTWARE.
-
-```
-
-### MIT License
-
-Used by:
-
 - `aes 0.9.2`
 
 ```text
@@ -3461,6 +3444,42 @@ Used by:
 
 ```text
 Copyright (c) 2018-2025 The RustCrypto Project Developers
+
+Permission is hereby granted, free of charge, to any
+person obtaining a copy of this software and associated
+documentation files (the "Software"), to deal in the
+Software without restriction, including without
+limitation the rights to use, copy, modify, merge,
+publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software
+is furnished to do so, subject to the following
+conditions:
+
+The above copyright notice and this permission notice
+shall be included in all copies or substantial portions
+of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
+ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
+TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
+SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
+IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+DEALINGS IN THE SOFTWARE.
+
+```
+
+### MIT License
+
+Used by:
+
+- `ed25519 3.0.0`
+- `signature 3.0.0`
+
+```text
+Copyright (c) 2018-2026 RustCrypto Developers
 
 Permission is hereby granted, free of charge, to any
 person obtaining a copy of this software and associated
@@ -4201,11 +4220,11 @@ DEALINGS IN THE SOFTWARE.
 
 Used by:
 
-- `serde_spanned 1.1.1`
-- `toml 1.1.4+spec-1.1.0`
-- `toml_datetime 1.1.1+spec-1.1.0`
-- `toml_parser 1.1.3+spec-1.1.0`
-- `toml_writer 1.1.2+spec-1.1.0`
+- `serde_spanned 1.1.3`
+- `toml 1.2.3+spec-1.1.0`
+- `toml_datetime 1.1.3+spec-1.1.0`
+- `toml_parser 1.1.7+spec-1.1.0`
+- `toml_writer 1.2.0+spec-1.1.0`
 
 ```text
 Copyright (c) Individual contributors
@@ -4779,7 +4798,7 @@ Used by:
 - `serde 1.0.229`
 - `serde_core 1.0.229`
 - `serde_derive 1.0.229`
-- `serde_json 1.0.154`
+- `serde_json 1.0.157`
 - `syn 2.0.119`
 - `syn 3.0.4`
 - `thiserror-impl 1.0.69`
@@ -4959,7 +4978,7 @@ Used by:
 
 - `aho-corasick 1.1.5`
 - `memchr 2.8.3`
-- `walkdir 2.5.0`
+- `walkdir 2.5.1`
 
 ```text
 The MIT License (MIT)
